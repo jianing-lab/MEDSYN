@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: "If you use MEDSYN, please cite the paper below."
+title: "MEDSYN: Benchmarking Multi-EviDence SYNthesis in Complex Clinical Cases for Multimodal Large Language Models"
+repository-code: "https://github.com/jianing-lab/MEDSYN"
+url: "https://huggingface.co/datasets/Frank-xd/MEDSYN"
+license: Apache-2.0
+keywords:
+  - medical benchmark
+  - multimodal large language models
+  - clinical diagnosis
+  - differential diagnosis
+  - evidence synthesis
+authors:
+  - family-names: Chen
+    given-names: Boqi
+  - family-names: Liu
+    given-names: Xudong
+  - family-names: Peng
+    given-names: Jiachuan
+  - family-names: Frey-Marti
+    given-names: Marianne
+  - family-names: Lam
+    given-names: Kyle
+  - family-names: Zheng
+    given-names: Bang
+  - family-names: Li
+    given-names: Lin
+  - family-names: Qiu
+    given-names: Jianing
+preferred-citation:
+  type: conference-paper
+  title: "MEDSYN: Benchmarking Multi-EviDence SYNthesis in Complex Clinical Cases for Multimodal Large Language Models"
+  authors:
+    - family-names: Chen
+      given-names: Boqi
+    - family-names: Liu
+      given-names: Xudong
+    - family-names: Peng
+      given-names: Jiachuan
+    - family-names: Frey-Marti
+      given-names: Marianne
+    - family-names: Lam
+      given-names: Kyle
+    - family-names: Zheng
+      given-names: Bang
+    - family-names: Li
+      given-names: Lin
+    - family-names: Qiu
+      given-names: Jianing
+  collection-title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  publisher:
+    name: "Association for Computational Linguistics"
+  conference:
+    name: "ACL 2026"
+    city: "San Diego"
+    country: US
+  month: 7
+  year: 2026
+  start: 23631
+  end: 23655
+  doi: "10.18653/v1/2026.findings-acl.1183"
+  url: "https://aclanthology.org/2026.findings-acl.1183/"
+  identifiers:
+    - type: other
+      value: "arXiv:2602.21950"
+      description: "arXiv preprint"

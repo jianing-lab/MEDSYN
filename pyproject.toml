@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medsyn"
+version = "1.0.0"
+description = "MEDSYN: Benchmarking Multi-EviDence SYNthesis in Complex Clinical Cases for Multimodal Large Language Models (Findings of ACL 2026)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Boqi Chen" },
+    { name = "Xudong Liu" },
+    { name = "Jiachuan Peng" },
+    { name = "Marianne Frey-Marti" },
+    { name = "Kyle Lam" },
+    { name = "Bang Zheng" },
+    { name = "Lin Li" },
+    { name = "Jianing Qiu" },
+]
+keywords = [
+    "medical benchmark",
+    "multimodal large language models",
+    "vision-language models",
+    "clinical diagnosis",
+    "differential diagnosis",
+    "evidence synthesis",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "datasets>=3.0",
+    "numpy",
+    "pandas>=2.1",
+    "pillow>=9.1",
+    "matplotlib>=3.7",
+    "tqdm",
+    "openai>=1.66",
+]
+
+[project.optional-dependencies]
+# Hugging Face models: the analyses of Section 4.3 and fine-tuning.
+models = [
+    "torch>=2.6",
+    "torchvision>=0.21",
+    "transformers>=4.57",
+    "accelerate>=0.26",
+    "qwen-vl-utils>=0.0.14",
+]
+# Model inference with VLMEvalKit (Section 4.1).
+eval = [
+    "medsyn[models]",
+    "vlmeval @ git+https://github.com/open-compass/VLMEvalKit.git@8eca8e5a1e27ba10c4e3760d09f912f11dca2389",
+]
+# Targeted supervised fine-tuning (Appendix D).
+sft = ["medsyn[models]", "deepspeed>=0.14"]
+dev = ["pytest"]
+
+[project.urls]
+Paper = "https://aclanthology.org/2026.findings-acl.1183/"
+arXiv = "https://arxiv.org/abs/2602.21950"
+Dataset = "https://huggingface.co/datasets/Frank-xd/MEDSYN"
+Repository = "https://github.com/jianing-lab/MEDSYN"
+
+[tool.setuptools.packages.find]
+include = ["medsyn*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

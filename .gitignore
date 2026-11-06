@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Outputs and local data
+outputs/
+data/
+checkpoints/
+*.jsonl
+human_eval*.html
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+.env
